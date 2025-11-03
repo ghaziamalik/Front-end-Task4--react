@@ -1,0 +1,127 @@
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  min-height: 100vh;
+}
+
+
+.app-container {
+  background: #fff;
+  margin-top: 50px;
+  padding: 30px 40px;
+  width: 90%;
+  max-width: 800px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+header {
+  text-align: center;
+  color: #3a3a3a;
+  margin-bottom: 20px;
+}
+
+
+.form-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+input,
+select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 200px;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.2s;
+}
+
+input:focus,
+select:focus {
+  border-color: #4c77ff;
+  box-shadow: 0 0 5px #4c77ff55;
+}
+
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: all 0.2s;
+}
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.reset {
+  background: #ff5b5b;
+  color: white;
+}
+
+.calc-btn {
+  display: block;
+  margin: 15px auto;
+  background: #4c77ff;
+  color: white;
+  font-weight: bold;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  text-align: center;
+}
+
+th {
+  background: #4c77ff;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+.remove {
+  background: #eaff70;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+
+.result {
+  background: #f1f9ff;
+  border: 2px solid #4c77ff;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.result h2 {
+  color: #007bff;
+  margin-top: 10px;
+}
